@@ -7,6 +7,8 @@ ENV PYTHONUNBUFFERED=1
 # 3. Set Working Directory
 WORKDIR /code
 
+RUN echo "=== FILE STRUCTURE ===" 
+
 # 4. Install FFmpeg
 RUN apt-get update && apt-get install -y ffmpeg
 
