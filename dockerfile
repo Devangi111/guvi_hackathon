@@ -31,4 +31,4 @@ ENV HF_HOME=/code/cache
 RUN chmod -R 777 /code/final_custom_model
 
 # 8. Start
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "7860"]
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "7860"]
