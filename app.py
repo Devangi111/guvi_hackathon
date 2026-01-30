@@ -18,13 +18,13 @@ API_KEY = "sk_test_123456789"
 MODEL_ID = "./final_custom_model" # Points to your custom trained folder
 
 # --- SSL BYPASS ---
-import ssl
-try:
-    _create_unverified_https_context = ssl._create_unverified_context
-except AttributeError:
-    pass
-else:
-    ssl._create_default_https_context = _create_unverified_https_context
+# import ssl
+# try:
+#     _create_unverified_https_context = ssl._create_unverified_context
+# except AttributeError:
+#     pass
+# else:
+#     ssl._create_default_https_context = _create_unverified_https_context
 
 # --- LOAD MODEL ---
 print(f"⏳ System Startup: Loading Custom AI Brain...")
