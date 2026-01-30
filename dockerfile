@@ -11,6 +11,7 @@ ENV PYTHONUNBUFFERED=1
 
 # 4. Set Working Directory
 WORKDIR /app
+RUN echo "=== FILE STRUCTURE ===" && ls -la /code && echo "======================"
 
 # 5. Install FFmpeg (User-level trick: switch to root briefly or install before)
 # NOTE: To install ffmpeg, we MUST be root. So we switch, install, then switch back.
