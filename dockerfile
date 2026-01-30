@@ -26,5 +26,6 @@ RUN pip install --no-cache-dir --upgrade -r requirements.txt
 # 7. Copy Application Code & Model
 COPY --chown=user . /app
 
+
 # 8. Start the App
 CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "7860"]
