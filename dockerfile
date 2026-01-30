@@ -1,5 +1,5 @@
 # 1. Use Python 3.9
-FROM python:3.9
+FROM python:3.11
 
 # 2. Force Unbuffered Logs
 ENV PYTHONUNBUFFERED=1
