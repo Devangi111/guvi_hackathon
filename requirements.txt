@@ -1,11 +1,11 @@
 fastapi
 uvicorn
-pydantic
 python-multipart
-numpy
-librosa
-scipy
-torch  # If using a PyTorch model
-transformers
+torch
 torchaudio
-edge_tts
+transformers
+librosa
+numpy
+scipy
+safetensors
+pydub
